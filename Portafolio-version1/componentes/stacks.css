@@ -1,0 +1,45 @@
+.stacks {
+    margin-top: 20px;
+}
+
+.stacks h3 {
+ font-size: 10px;   
+}
+
+.stacks ul {
+    list-style: none;
+    border-radius: 3px;
+    display: flex;
+    gap: 10px;
+}
+
+.stacks ul li {
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 7px 20px;
+    margin-top: 10px;
+}
+
+.html {
+    background-color: #8842ab;
+    color:#f5e1ff;
+    font-weight:  600;
+}
+
+.css {
+    background-color: #a25590;
+    color: #fff2d8;
+    font-weight: 600;
+}
+
+.win {
+    background-color: #d26f9b;
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+.code {
+    background-color: #8d3b5a;
+    color: #fcecc9;
+    font-weight: 600;
+}
